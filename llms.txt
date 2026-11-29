@@ -7,7 +7,7 @@
 - Email: micky4you2@gmail.com
 - WhatsApp: +92 371 2527366
 - LinkedIn: https://www.linkedin.com/in/syed-umer-dev/
-- GitHub: https://github.com/micki1234 (public: portfolio-site, hacklab-mini)
+- GitHub: https://github.com/syed-umer-dev (public: portfolio-site, hacklab-mini)
 - Portfolio: https://syed-umer.netlify.app/
 - Résumé (PDF): https://syed-umer.netlify.app/resume.pdf
 

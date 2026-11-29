@@ -1,7 +1,7 @@
 # Syed Umer
 
 Full-stack web developer · Islamabad and Rawalpindi, Pakistan (UTC+5)
-micky4you2@gmail.com · WhatsApp +92 371 2527366 · linkedin.com/in/syed-umer-dev · github.com/micki1234
+micky4you2@gmail.com · WhatsApp +92 371 2527366 · linkedin.com/in/syed-umer-dev · github.com/syed-umer-dev
 
 ## Summary
 
