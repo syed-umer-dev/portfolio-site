@@ -1,0 +1,28 @@
+# Syed Umer, full-stack web developer
+
+> Self-taught full-stack web developer in Islamabad and Rawalpindi, Pakistan (UTC+5). Six web projects are live, two of them client sites. Built with AI coding tools; he owns the decisions, data model, review, testing and deployment, and can explain each project. Open to full-time, contract, freelance and agency work, remote.
+
+## Contact
+
+- Email: micky4you2@gmail.com
+- WhatsApp: +92 371 2527366
+- LinkedIn: https://www.linkedin.com/in/syed-umer-dev/
+- Portfolio: https://syed-umer.netlify.app/
+- Résumé (PDF): https://syed-umer.netlify.app/resume.pdf
+
+## Live projects
+
+- [CasaLore](https://casalore-pk.vercel.app/): client work. A booking site for serviced apartments and car rental. Supabase backend (Postgres with row-level security, a TypeScript edge function API, storage buckets) and a manager dashboard. 29 commits, Sep–Nov 2026.
+- [codefortlab.xyz](https://www.codefortlab.xyz/): his own agency site on Next.js 16 and TypeScript, with Zod, Resend and Upstash Redis, a staged CSP, five browser tools (Ramadan planner, calendar wallpaper, WhatsApp QR poster, invoice maker, security-header scanner) and self-done SEO including llms.txt. 93 commits, Jun–Nov 2026.
+- [Quran Teaching Academy](https://quran-teaching-academy.netlify.app/): an English and Urdu website. Behind it, a Next.js app with admin, teacher and family portals that runs locally, tested with Playwright and axe. Sep 2026.
+- [HackLab Mini](https://hacklab-mini.hacklab-mini.workers.dev/): practice labs for access-control and SQL injection bugs. Express and SQLite locally; Cloudflare Workers and D1 online. 24 tests. Sep 2026.
+- [BattleHub](https://battle-hub-wheat.vercel.app/): demo. PUBG Mobile tournament registration on React, Vite, Express, JWT logins and SQLite. May–Jun 2026.
+- [Gillani Ibne Gillani Travel & Tours](https://www.gillanitravels.com/): client work. An English and Arabic travel agency site with full right-to-left layout. He hosts and maintains it. Oct–Nov 2026.
+
+## In progress
+
+- SecurityM++: a phone-to-PC link with a Python FastAPI server and a Kotlin Android app, QR pairing and TLS certificate pinning. 77 pytest tests. Not public.
+
+## Skills
+
+Next.js, React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Supabase (Postgres, RLS, Edge Functions, Storage), Node.js, Express, REST APIs, SQLite, Cloudflare Workers and D1, JWT auth, Python, FastAPI, node:test, pytest, Playwright, Git, Vercel, Netlify, SEO and structured data. Manual web security testing with Burp Suite (APIs, authentication flows), PortSwigger Web Security Academy and some bug bounty; no certifications.
